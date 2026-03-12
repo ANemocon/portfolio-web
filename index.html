@@ -1,0 +1,517 @@
+
+<!DOCTYPE html>
+<html lang="es"><head>  
+    <meta charset="UTF-8" />  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
+    <title>Andrés Arias – UX/UI Portfolio</title>  <link rel="stylesheet" href="styles.css" />  
+    <link rel="preconnect" href="https://fonts.googleapis.com">  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  <!-- Puedes cambiar la tipografía; puse Inter como base -->  
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">Andrés Arias</a>
+        <nav class="main-nav">
+          <a href="index.html" class="nav-link nav-link--active">Home</a>
+          <a href="#case-studies" class="nav-link">Case Studies</a>
+          <a href="about.html" class="nav-link">About me</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+     <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-kicker">Creating</p>
+          <h1 class="hero-title">
+            <span>Human-Centered</span><br />
+            <span>Digital Experiences</span>
+          </h1>
+          <p class="hero-subtitle">
+            I design intuitive, beautiful, and high impact interfaces for global teams and fast-growing digital products.
+          </p>
+          <div class="hero-actions">
+            <a href="#case-studies" class="btn btn--primary">View case Studies</a>
+            <a href="cv.html" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Download CV</a>
+          </div>
+          <div class="hero-social">
+            <a href="https://www.linkedin.com/in/andres-arias-nemocon/?locale=en_US" aria-label="LinkedIn" class="icon-btn" rel="noopener noreferrer" tarject="_blank">in</a>
+            <a href="https://github.com/ANemocon" aria-label="GitHub" class="icon-btn" rel="noopener noreferrer" tarject="_blank">Gh</a>
+            <a href="https://www.behance.net/Nemoc" aria-label="Behance" class="icon-btn" rel="noopener noreferrer" tarject="_blank">Be</a>
+          </div>
+          <button class="scroll-down" data-scroll-target="#case-studies" aria-label="Scroll to case studies">
+            ↓
+          </button>
+        </div>
+      </div>
+    </section>
+ <!-- Case Studies -->
+ <section id="case-studies" class="section case-studies">
+    <div class="container">
+      <header class="section-header">
+        <h2>Case Studies</h2>
+        <p>Select projects showcasing my approach to solving complex UX challenges.</p>
+      </header>
+
+      <div class="case-grid">
+        <!-- Card 1 -->
+        <article class="case-card" data-modal-target="#modal-juan-valdez">
+          <div class="case-image case-image--1"></div>
+          <div class="case-info">
+            <h3>Coffee app - UX UI</h3>
+            <p class="case-meta">B2C · Food industry</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="case-card" data-modal-target="#modal-liberty">
+          <div class="case-image case-image--2"></div>
+          <div class="case-info">
+            <h3>Fast payment platform - UX UI</h3>
+            <p class="case-meta">B2C · Insurtech</p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="case-card" data-modal-target="#modal-polaris">
+          <div class="case-image case-image--3"></div>
+          <div class="case-info">
+            <h3>Centralized Data Platform - UX UI</h3>
+            <p class="case-meta">B2B</p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="case-card" data-modal-target="#modal-sisben">
+          <div class="case-image case-image--4"></div>
+          <div class="case-info">
+            <h3>Digital transformation - UX UI</h3>
+            <p class="case-meta">B2C / B2B · Govtech</p>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="case-card" data-modal-target="#modal-rnmc">
+          <div class="case-image case-image--5"></div>
+          <div class="case-info">
+            <h3>Digital tool redesign RNMC 2.0 - UI</h3>
+            <p class="case-meta">B2B</p>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="case-card" data-modal-target="#modal-si-joven">
+          <div class="case-image case-image--6"></div>
+          <div class="case-info">
+            <h3>Opportunities for young people - UI</h3>
+            <p class="case-meta">B2C / B2B · Govtech</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">Andrés Fernando Arias</p>
+        <p class="footer-role">Senior UX/UI designer & Consultant</p>
+      </div>
+      <div class="footer-contact">
+        <a href="mailto:diandresarias@gmail.com">diandresarias@gmail.com</a>
+        <span>© 2026 Andrés Arias. All rights reserved</span>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/andres-arias-nemocon/?locale=en_US" class="icon-btn" alt="LinkedIn">in</a>
+        <a href="https://github.com/ANemocon" aria-label="GitHub" class="icon-btn" alt="GitHub">Gh</a>
+        <a href="https://www.behance.net/Nemoc" aria-label="Behance" class="icon-btn" alt="Behance">Be</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal detalle Juan Valdez / Coffee app -->
+  <div id="modal-juan-valdez" class="modal modal--juan" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-juan-valdez-title">
+      <div class="modal-header">
+        <button class="modal-back" type="button" data-modal-close>← Atrás</button>
+        <div class="modal-header-main">
+          <p class="modal-kicker">B2C · Food industry</p>
+          <h2 id="modal-juan-valdez-title" class="modal-title">JUAN VALDEZ APP</h2>
+          <p class="modal-subtitle">
+            Redesigning the Juan Valdez App to Reduce Drop-Off and Drive User Engagement
+          </p>
+        </div>
+        <div class="modal-logo">
+          <img src="img/logo-juan-valdez.png" alt="Juan Valdez Logo" class="modal-logo-img">
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-body-left">
+          <div class="modal-meta-grid">
+            <div>
+              <p class="modal-meta-label">My role:</p>
+              <p class="modal-meta-value">Designer UX/UI</p>
+            </div>
+            <div>
+              <p class="modal-meta-label">Duration:</p>
+              <p class="modal-meta-value">9 weeks</p>
+            </div>
+            <div>
+              <p class="modal-meta-label">Tools:</p>
+              <p class="modal-meta-value">Figma</p>
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <h3>Goal:</h3>
+            <p>
+              Redesign the Juan Valdez mobile application by improving core functionalities and optimizing the
+              end-to-end user experience, with the objective of reducing user drop-off, increasing engagement,
+              and strengthening user preference for the native app over third-party delivery platforms.
+            </p>
+          </div>
+
+          <div class="modal-section">
+            <h3>Solution:</h3>
+            <p>
+              A mobile application with a more intuitive and effective layout, improved address management
+              functionality, and accurate, up-to-date information about stores and products. The experience is
+              further enhanced by a comprehensive shopping cart summary that allows users to easily review and edit
+              their selected items.
+            </p>
+          </div>
+        </div>
+
+        <div class="modal-body-right">
+          <div class="modal-phones modal-phones--juan"></div>
+          <a href="https://www.behance.net/gallery/135997411/Juan-Valdez-APP" class="btn btn--primary modal-cta modal-cta--juan" target="_blank" rel="noopener noreferrer">
+            View project on Behance
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal detalle Payment platform / Liberty -->
+  <div id="modal-liberty" class="modal modal--liberty" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-liberty-title">
+      <div class="modal-header">
+        <button class="modal-back" type="button" data-modal-close>← Atrás</button>
+        <div class="modal-header-main">
+          <p class="modal-kicker">B2C · Insurtech</p>
+          <h2 id="modal-liberty-title" class="modal-title">Payment platform - Liberty ensurance</h2>
+          <p class="modal-subtitle">
+            Plataforma para realizar pagos rápidos de las pólizas de Liberty Seguros.
+          </p>
+        </div>
+        <div class="modal-logo">
+          <img src="img/logo-liberty.png" alt="Liberty Seguros Logo" class="modal-logo-img">
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-body-left">
+          <div class="modal-meta-grid">
+            <div>
+              <p class="modal-meta-label">My role:</p>
+              <p class="modal-meta-value">Designer UX/UI</p>
+            </div>
+            <div>
+              <p class="modal-meta-label">Duration:</p>
+              <p class="modal-meta-value">9 weeks</p>
+            </div>
+            <div>
+              <p class="modal-meta-label">Tools:</p>
+              <p class="modal-meta-value">Figma</p>
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <h3>Goal:</h3>
+            <p>
+              Redesign the payments platform to streamline the flow for policy holders, decrease friction during
+              checkout and increase digital adoption for recurring payments.
+            </p>
+          </div>
+
+          <div class="modal-section">
+            <h3>Solution:</h3>
+            <p>
+              A responsive web experience focused on clarity and trust, with simplified forms, clear hierarchy of
+              information, and guidance throughout the payment journey to reduce errors and drop-offs.
+            </p>
+          </div>
+        </div>
+
+        <div class="modal-body-right">
+          <div class="modal-phones modal-phones--liberty"></div>
+          <a href="https://www.behance.net/gallery/112731791/Portal-de-pagos-Liberty-Seguros" class="btn btn--primary modal-cta modal-cta--liberty" target="_blank" rel="noopener noreferrer">
+            View project on Behance
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal detalle POLARIS / Centralized Data Platform -->
+  <div id="modal-polaris" class="modal modal--polaris" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-polaris-title">
+      <div class="modal-header">
+        <button class="modal-back" type="button" data-modal-close>← Atrás</button>
+        <div class="modal-header-main">
+          <p class="modal-kicker">B2B</p>
+          <h2 id="modal-polaris-title" class="modal-title">POLARIS</h2>
+          <p class="modal-subtitle">
+            Centralized Data Platform.
+          </p>
+        </div>
+        <div class="modal-logo">
+          <img src="img/logo-polaris.png" alt="Polaris Logo" class="modal-logo-img">
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-body-left">
+          <div class="modal-meta-grid">
+            <div>
+              <p class="modal-meta-label">My role:</p>
+              <p class="modal-meta-value">IT Designer</p>
+            </div>
+            <div>
+              <p class="modal-meta-label">Duration:</p>
+              <p class="modal-meta-value">14 months</p>
+            </div>
+            <div>
+              <p class="modal-meta-label">Tools:</p>
+              <p class="modal-meta-value">Figma</p>
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <h3>Goal:</h3>
+            <p>
+              Design a web solution that can organize company data, unifying sources, avoiding outdated data, and centralizing all information, thereby increasing the accuracy of executive decisions.
+            </p>
+          </div>
+
+          <div class="modal-section">
+            <h3>Solution:</h3>
+            <p>
+              A centralized data platform that allows for the management of an organization and the participation of different departments in a system where they can access up-to-date data at all times.
+              <br>
+              <br>
+              <br>
+              It is a service design model that enables innovation in the use of company resources, improving processes, reducing time, increasing employee satisfaction, and allowing for significant organizational progress toward successful digital transformation.
+            </p>
+          </div>
+        </div>
+
+        <div class="modal-body-right">
+          <div class="modal-phones modal-phones--polaris"></div>
+          <a href="https://www.behance.net/gallery/242728471/Polaris" class="btn btn--primary modal-cta modal-cta--polaris" target="_blank" rel="noopener noreferrer">
+            View project on Behance
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal detalle Digital transformation / Sisbén -->
+  <div id="modal-sisben" class="modal modal--sisben" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-sisben-title">
+      <div class="modal-header">
+        <button class="modal-back" type="button" data-modal-close>← Atrás</button>
+        <div class="modal-header-main">
+          <p class="modal-kicker">B2C / B2B · Govtech</p>
+          <h2 id="modal-sisben-title" class="modal-title">Digital transformation</h2>
+          <p class="modal-subtitle">
+            Redesigning the Sisbén application to improve access to social services.
+          </p>
+        </div>
+        <div class="modal-logo">
+          <img src="img/logo-sisben.png" alt="Sisbén Logo" class="modal-logo-img">
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-body-left">
+          <div class="modal-meta-grid">
+            <div>
+              <p class="modal-meta-label">My role:</p>
+              <p class="modal-meta-value">Designer UX/UI</p>
+            </div>
+            <div>
+              <p class="modal-meta-label">Duration:</p>
+              <p class="modal-meta-value">3 years</p>
+            </div>
+            <div>
+              <p class="modal-meta-label">Tools:</p>
+              <p class="modal-meta-value">Adobe XD</p>
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <h3>Goal:</h3>
+            <p>
+              Improve the digital experience for citizens and internal teams by simplifying processes and bringing
+              clarity to eligibility, applications and follow-up stages.
+            </p>
+          </div>
+
+          <div class="modal-section">
+            <h3>Solution:</h3>
+            <p>
+              A renewed mobile experience that prioritizes accessibility, readability and clear task flows so users can
+              easily find information, complete actions and track their status.
+            </p>
+          </div>
+        </div>
+
+        <div class="modal-body-right">
+          <div class="modal-phones modal-phones--sisben"></div>
+          <a href="https://www.behance.net/gallery/96956339/SIsben-App" class="btn btn--primary modal-cta modal-cta--sisben" target="_blank" rel="noopener noreferrer">
+            View project on Behance
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal detalle RNMC 2.0 -->
+  <div id="modal-rnmc" class="modal modal--rnmc" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-rnmc-title">
+      <div class="modal-header">
+        <button class="modal-back" type="button" data-modal-close>← Atrás</button>
+        <div class="modal-header-main">
+          <p class="modal-kicker">B2B</p>
+          <h2 id="modal-rnmc-title" class="modal-title">Digital tool redesign RNMC 2.0</h2>
+          <p class="modal-subtitle">
+            Redesigning the RNMC tool to improve field data capture and supervision.
+          </p>
+        </div>
+        <div class="modal-logo">
+          <img src="img/logo-rnmc.png" alt="RNMC Logo" class="modal-logo-img">
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-body-left">
+          <div class="modal-meta-grid">
+            <div>
+              <p class="modal-meta-label">My role:</p>
+              <p class="modal-meta-value">Designer UI</p>
+            </div>
+            <div>
+              <p class="modal-meta-label">Duration:</p>
+              <p class="modal-meta-value">9 weeks</p>
+            </div>
+            <div>
+              <p class="modal-meta-label">Tools:</p>
+              <p class="modal-meta-value">Figma</p>
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <h3>Goal:</h3>
+            <p>
+              Redesign the RNMC tool to improve field data capture and supervision.
+            </p>
+          </div>
+
+          <div class="modal-section">
+            <h3>Solution:</h3>
+            <p>
+              I created a new interface for the RNMC tool that is more intuitive and easy to use, with a clear and concise design that makes it easier for police officers to capture data and supervise the field.
+              <br>
+              <br>
+              I also created a new design system for the RNMC tool that is more consistent and easy to use, with a clear and concise design that makes it easier for police officers to capture data and supervise the field.
+            </p>
+          </div>
+        </div>
+
+        <div class="modal-body-right">
+          <div class="modal-phones modal-phones--rnmc"></div>
+          <a href="https://www.behance.net/gallery/184974539/RNMC-20" class="btn btn--primary modal-cta modal-cta--rnmc" target="_blank" rel="noopener noreferrer">
+            View project on Behance
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal detalle Opportunities for young people / Sí Joven -->
+  <div id="modal-si-joven" class="modal modal--si-joven" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-si-joven-title">
+      <div class="modal-header">
+        <button class="modal-back" type="button" data-modal-close>← Atrás</button>
+        <div class="modal-header-main">
+          <p class="modal-kicker">B2C / B2B · Govtech</p>
+          <h2 id="modal-si-joven-title" class="modal-title">Opportunities for young people</h2>
+          <p class="modal-subtitle">
+            A digital experience to connect young people with programs, benefits and learning opportunities.
+          </p>
+        </div>
+        <div class="modal-logo">
+          <img src="img/logo-si-joven.png" alt="Sí Joven Logo" class="modal-logo-img">
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-body-left">
+          <div class="modal-meta-grid">
+            <div>
+              <p class="modal-meta-label">My role:</p>
+              <p class="modal-meta-value">Designer UX/UI</p>
+            </div>
+            <div>
+              <p class="modal-meta-label">Duration:</p>
+              <p class="modal-meta-value">5 months</p>
+            </div>
+            <div>
+              <p class="modal-meta-label">Tools:</p>
+              <p class="modal-meta-value">Adobe XD</p>
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <h3>Goal:</h3>
+            <p>
+              Encourage participation and engagement among young citizens by organizing dispersed information into a
+              single, easy-to-navigate platform.
+            </p>
+          </div>
+
+          <div class="modal-section">
+            <h3>Solution:</h3>
+            <p>
+              A mobile-first interface with clear categories, content cards and calls to action that make programs and
+              activities more discoverable and attractive.
+            </p>
+          </div>
+        </div>
+
+        <div class="modal-body-right">
+          <div class="modal-phones modal-phones--si-joven"></div>
+          <a href="https://www.behance.net/gallery/97196579/Si-joven-APP" class="btn btn--primary modal-cta modal-cta--si-joven" target="_blank" rel="noopener noreferrer">
+            View project on Behance
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
